@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kho Đề Kiểm tra &amp; Luyện tập | Toan360 — Thầy Lê Hoài Vũ</title>
+  <meta name="description" content="Kho đề Toán THPT phân theo Lớp 10, Lớp 11, Lớp 12 và theo kỳ kiểm tra GKI, HKI, GKII, HKII cùng chuyên mục Thi thử Tốt nghiệp THPT cho Lớp 12." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ============================================================
+       BẢNG MÀU ĐỒNG BỘ TRANG CHỦ: "GIẤY & MỰC" (TOAN360)
+       ============================================================ */
+    :root {
+      --bg: #F7F6F2;            /* Nền giấy ngà dịu mắt */
+      --surface: #FFFFFF;       /* Nền thẻ nội dung */
+      --surface-soft: #FBFBF8;  /* Nền phụ rất nhẹ */
+      --border: #E4E1DA;        /* Viền mảnh tự nhiên */
+      --text: #1F2933;          /* Chữ chính đen than */
+      --muted: #52606D;         /* Chữ phụ xám ấm */
+
+      --primary: #1E3A5F;       /* Xanh mực đậm (Kiểm tra & Chủ đạo) */
+      --primary-hover: #162C49;
+      --primary-soft: #EBF0F6;
+
+      --teal: #0F766E;          /* Xanh ngọc dịu (Luyện tập có gợi ý) */
+      --teal-hover: #0B5D57;
+      --teal-soft: #E6F4F1;
+
+      --amber: #B45309;         /* Cam đất ấm (Thi thử TN THPT & Điểm nhấn) */
+      --amber-hover: #92400E;
+      --amber-text: #9A4A10;
+      --amber-soft: #FEF3E7;
+
+      --radius: 16px;
+      --radius-sm: 12px;
+      --shadow: 0 4px 18px rgba(30, 58, 95, 0.055);
+      --shadow-hover: 0 12px 26px rgba(30, 58, 95, 0.11);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Thanh điều hướng đồng bộ với trang chủ */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(247, 246, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.08rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand svg {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--muted);
+      line-height: 1.1;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary);
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .back-link:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+    }
+
+    /* Phần mở đầu */
+    .hero {
+      padding: 38px 0 30px;
+      background-image:
+        linear-gradient(to right, rgba(30, 58, 95, 0.042) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 58, 95, 0.042) 1px, transparent 1px);
+      background-size: 32px 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--amber);
+    }
+
+    h1 {
+      font-size: clamp(1.65rem, 3.4vw, 2.2rem);
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 0.98rem;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text);
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .legend-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .dot-navy { background: var(--primary); }
+    .dot-teal { background: var(--teal); }
+    .dot-amber { background: var(--amber); }
+
+    /* Nội dung chính */
+    main {
+      flex: 1;
+      padding: 28px 0 60px;
+    }
+
+    /* Thanh lọc 2 tầng: Khối lớp + Loại kiểm tra + Chế độ + Tìm kiếm */
+    .toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar-divider {
+      height: 1px;
+      background: var(--border);
+    }
+
+    .grade-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .grade-btn {
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.15s ease;
+    }
+
+    .grade-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .grade-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .count-pill {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(30, 58, 95, 0.1);
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .grade-btn.active .count-pill {
+      background: rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+    }
+
+    .search-wrap {
+      position: relative;
+      min-width: 220px;
+      flex: 0 1 300px;
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 8px 12px 8px 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+      background: var(--surface);
+    }
+
+    .filter-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .chip-btn {
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip-btn:hover {
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .chip-btn.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .chip-btn[data-ky="TN_THPT"].active {
+      background: var(--amber-soft);
+      border-color: var(--amber);
+      color: var(--amber-text);
+    }
+
+    .chip-btn[data-mode="LUYEN_TAP"].active {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    .result-meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .reset-btn {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--primary);
+      background: transparent;
+      border: none;
+      text-decoration: underline;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    /* Khu vực từng Khối lớp */
+    .grade-sections {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .grade-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .grade-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .grade-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .grade-badge-lg {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 1.08rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .grade-block[data-khoi="12"] .grade-badge-lg {
+      background: var(--amber-soft);
+      color: var(--amber-text);
+    }
+
+    .grade-block[data-khoi="11"] .grade-badge-lg {
+      background: var(--teal-soft);
+      color: var(--teal);
+    }
+
+    .grade-header h2 {
+      font-size: 1.28rem;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+    }
+
+    .grade-header p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .grade-total {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 4px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Các mục kỳ kiểm tra bên trong từng khối */
+    .cat-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .cat-section {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-soft);
+      padding: 16px 18px;
+    }
+
+    .cat-section.is-tn {
+      border-color: rgba(180, 83, 9, 0.32);
+      background: #FFFCF6;
+    }
+
+    .cat-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .cat-title {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cat-pill {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .cat-section.is-tn .cat-pill {
+      background: var(--amber-soft);
+      color: var(--amber-text);
+    }
+
+    .cat-title h3 {
+      font-size: 1rem;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .cat-count {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Lưới thẻ đề bên trong mỗi kỳ */
+    .exam-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .exam-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+
+    .exam-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--primary);
+    }
+
+    .exam-card.is-practice::before {
+      background: var(--teal);
+    }
+
+    .exam-card.is-tn::before {
+      background: var(--amber);
+    }
+
+    .exam-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(30, 58, 95, 0.08);
+      border-color: rgba(30, 58, 95, 0.35);
+    }
+
+    .exam-card.is-practice:hover {
+      border-color: rgba(15, 118, 110, 0.42);
+    }
+
+    .exam-card.is-tn:hover {
+      border-color: rgba(180, 83, 9, 0.45);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .badge {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge-code {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .badge-exam {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .badge-practice {
+      background: var(--teal-soft);
+      color: var(--teal);
+    }
+
+    .badge-tn {
+      background: var(--amber-soft);
+      color: var(--amber-text);
+    }
+
+    .exam-card h4 {
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .exam-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      flex: 1;
+    }
+
+    .exam-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .exam-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .exam-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .btn-open {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 15px;
+      border-radius: 9px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      background: var(--primary);
+      color: #FFFFFF;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-open:hover {
+      background: var(--primary-hover);
+    }
+
+    .is-practice .btn-open {
+      background: var(--teal);
+    }
+
+    .is-practice .btn-open:hover {
+      background: var(--teal-hover);
+    }
+
+    .is-tn .btn-open {
+      background: var(--amber);
+    }
+
+    .is-tn .btn-open:hover {
+      background: var(--amber-hover);
+    }
+
+    .file-hint {
+      font-size: 0.75rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      overflow-wrap: anywhere;
+    }
+
+    /* Ô chờ sẵn khi mục chưa có đề */
+    .cat-empty {
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 13px 16px;
+      font-size: 0.87rem;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cat-empty-folder {
+      font-size: 0.76rem;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    /* Lưới tổng quan nhanh khi xem tất cả */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .overview-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .overview-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+
+    .overview-card.is-11:hover {
+      border-color: var(--teal);
+    }
+
+    .overview-card.is-12:hover {
+      border-color: var(--amber);
+    }
+
+    .overview-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .overview-top strong {
+      font-size: 1.04rem;
+      color: var(--primary);
+    }
+
+    .overview-tags {
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .empty-search {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 40px 24px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .empty-search strong {
+      display: block;
+      font-size: 1.04rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    /* Chân trang */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 32px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    @media (max-width: 820px) {
+      .overview-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .exam-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .grade-block {
+        padding: 18px 16px;
+      }
+
+      .cat-section {
+        padding: 14px;
+      }
+
+      .search-wrap {
+        flex: 1 1 100%;
+        min-width: 0;
+      }
+
+      .back-link {
+        font-size: 0.82rem;
+        padding: 6px 11px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- THANH ĐIỀU HƯỚNG -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://thayvu-toan.github.io/">
+        <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="9" fill="#1E3A5F" />
+          <path d="M9 24H27M18 9V27" stroke="rgba(255,255,255,0.28)" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M10 23C13.5 22.5 15.5 17 18 14.5C20.5 12 22.5 11.5 26 11.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="18" cy="14.5" r="2.7" fill="#F59E0B"/>
+        </svg>
+        <div>
+          Toan360
+          <small>Thầy Lê Hoài Vũ</small>
+        </div>
+      </a>
+      <a class="back-link" href="https://thayvu-toan.github.io/">← Về trang chủ</a>
+    </div>
+  </header>
+
+  <!-- PHẦN MỞ ĐẦU -->
+  <div class="hero">
+    <div class="container">
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Kho đề tương tác · Toán THPT
+      </div>
+      <h1>Kho đề Kiểm tra &amp; Luyện tập</h1>
+      <p>
+        Hệ thống đề phân theo <strong>Lớp 10, Lớp 11, Lớp 12</strong> và theo từng kỳ đánh giá <strong>GKI, HKI, GKII, HKII</strong> (riêng Lớp 12 có thêm mục <strong>Thi thử Tốt nghiệp THPT</strong>).
+      </p>
+      <div class="legend">
+        <span class="legend-item">
+          <span class="legend-dot dot-navy"></span>
+          <strong>Kiểm tra:</strong> Làm độc lập, không gợi ý
+        </span>
+        <span class="legend-item">
+          <span class="legend-dot dot-teal"></span>
+          <strong>Luyện tập:</strong> Có 3 nấc gợi ý từng bước
+        </span>
+        <span class="legend-item">
+          <span class="legend-dot dot-amber"></span>
+          <strong>Thi thử TN THPT:</strong> Dành riêng Lớp 12
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- KHU VỰC LỌC & HIỂN THỊ -->
+  <main>
+    <div class="container">
+      <!-- Lối tắt nhanh 3 khối -->
+      <div class="overview-grid" id="overview-grid" aria-label="Chọn nhanh theo khối lớp"></div>
+
+      <!-- Thanh lọc -->
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <div class="grade-tabs" role="tablist" aria-label="Lọc theo khối lớp">
+            <button class="grade-btn active" type="button" data-khoi="ALL">
+              Tất cả <span class="count-pill" id="count-ALL">0</span>
+            </button>
+            <button class="grade-btn" type="button" data-khoi="10">
+              Lớp 10 <span class="count-pill" id="count-10">0</span>
+            </button>
+            <button class="grade-btn" type="button" data-khoi="11">
+              Lớp 11 <span class="count-pill" id="count-11">0</span>
+            </button>
+            <button class="grade-btn" type="button" data-khoi="12">
+              Lớp 12 <span class="count-pill" id="count-12">0</span>
+            </button>
+          </div>
+
+          <div class="search-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input id="search-input" class="search-input" type="search" placeholder="Tìm mã đề, tên đề, lớp..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="toolbar-divider"></div>
+
+        <div class="toolbar-row">
+          <div class="chip-group" role="group" aria-label="Lọc theo kỳ kiểm tra">
+            <span class="filter-label">Loại đề:</span>
+            <button class="chip-btn active" type="button" data-ky="ALL">Tất cả</button>
+            <button class="chip-btn" type="button" data-ky="GKI">GKI</button>
+            <button class="chip-btn" type="button" data-ky="HKI">HKI</button>
+            <button class="chip-btn" type="button" data-ky="GKII">GKII</button>
+            <button class="chip-btn" type="button" data-ky="HKII">HKII</button>
+            <button class="chip-btn" type="button" data-ky="TN_THPT" id="btn-ky-tn">Thi thử TN THPT</button>
+          </div>
+
+          <div class="chip-group" role="group" aria-label="Lọc theo chế độ làm bài">
+            <span class="filter-label">Chế độ:</span>
+            <button class="chip-btn active" type="button" data-mode="ALL">Mọi chế độ</button>
+            <button class="chip-btn" type="button" data-mode="KIEM_TRA">Kiểm tra</button>
+            <button class="chip-btn" type="button" data-mode="LUYEN_TAP">Luyện tập</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="result-meta">
+        <span id="result-meta"></span>
+        <button class="reset-btn" id="reset-btn" type="button" hidden>Xóa bộ lọc</button>
+      </div>
+
+      <div class="grade-sections" id="grade-sections"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 <strong>Toan360</strong> · Thầy Lê Hoài Vũ · Toán THPT</div>
+      <div>Chậm lại một nhịp, hiểu chắc từ gốc.</div>
+    </div>
+  </footer>
+
+  <script>
+    /* =====================================================================
+       CẤU HÌNH KHỐI LỚP & KỲ KIỂM TRA
+       (Không cần sửa phần này trừ khi muốn thêm mục mới về sau)
+       ===================================================================== */
+    const CAU_HINH_KHOI = [
+      {
+        khoi: "10",
+        ten: "Lớp 10",
+        moTa: "Đề kiểm tra và luyện tập Toán 10 theo chương trình GDPT 2018.",
+        kyThi: ["GKI", "HKI", "GKII", "HKII"]
+      },
+      {
+        khoi: "11",
+        ten: "Lớp 11",
+        moTa: "Đề kiểm tra và luyện tập Toán 11 (các lớp 11A1 và khối 11).",
+        kyThi: ["GKI", "HKI", "GKII", "HKII"]
+      },
+      {
+        khoi: "12",
+        ten: "Lớp 12",
+        moTa: "Đề kiểm tra định kỳ và bộ đề Thi thử Tốt nghiệp THPT (12A1, 12A5, 12A6).",
+        kyThi: ["GKI", "HKI", "GKII", "HKII", "TN_THPT"]
+      }
+    ];
+
+    const THONG_TIN_KY = {
+      GKI: { nhan: "GKI", ten: "Kiểm tra Giữa học kì I", thuMuc: "gki" },
+      HKI: { nhan: "HKI", ten: "Kiểm tra Cuối học kì I", thuMuc: "hki" },
+      GKII: { nhan: "GKII", ten: "Kiểm tra Giữa học kì II", thuMuc: "gkii" },
+      HKII: { nhan: "HKII", ten: "Kiểm tra Cuối học kì II", thuMuc: "hkii" },
+      TN_THPT: { nhan: "TN THPT", ten: "Thi thử Tốt nghiệp THPT", thuMuc: "thi-thu-tn-thpt" }
+    };
+
+    /* =====================================================================
+       DANH SÁCH ĐỀ TRONG KHO
+       Khi tải đề mới lên GitHub, chỉ cần thêm 1 khối {} vào mảng dưới đây.
+       Các trường dữ liệu:
+       - maDe:     Mã đề (khớp chính xác cột MaDe trong tab DapAn của Google Sheets)
+       - tenDe:    Tiêu đề hiển thị trên thẻ
+       - moTa:     Mô tả ngắn gọn nội dung / phạm vi kiến thức
+       - khoi:     "10" | "11" | "12"
+       - kyThi:    "GKI" | "HKI" | "GKII" | "HKII" | "TN_THPT" (TN_THPT chỉ dùng cho Lớp 12)
+       - loai:     "KIEM_TRA" (độc lập, xanh mực) | "LUYEN_TAP" (3 nấc gợi ý, xanh ngọc)
+       - lop:      Ví dụ "12A5, 12A6", "12A1", "11A1", hoặc "Toàn khối 10"
+       - thoiGian: Ví dụ "45 phút", "90 phút" (có thể để "")
+       - file:     Đường dẫn file HTML trong kho, ví dụ "./lop-12/hki/1201.html"
+       ===================================================================== */
+    const DANH_SACH_DE = [
+      // --- MẪU THÊM ĐỀ MỚI (bỏ dấu // ở đầu từng dòng khi muốn kích hoạt) ---
+      // {
+      //   maDe: "1001",
+      //   tenDe: "Đề kiểm tra Giữa kì I — Toán 10",
+      //   moTa: "Mệnh đề, tập hợp, bất phương trình bậc nhất hai ẩn và hệ thức lượng.",
+      //   khoi: "10",
+      //   kyThi: "GKI",
+      //   loai: "KIEM_TRA",
+      //   lop: "Khối 10",
+      //   thoiGian: "90 phút",
+      //   file: "./lop-10/gki/1001.html"
+      // },
+      // {
+      //   maDe: "1101",
+      //   tenDe: "Luyện tập Giữa kì II — Toán 11",
+      //   moTa: "Quan hệ song song và vuông góc trong không gian (có 3 nấc gợi ý).",
+      //   khoi: "11",
+      //   kyThi: "GKII",
+      //   loai: "LUYEN_TAP",
+      //   lop: "11A1",
+      //   thoiGian: "45 phút",
+      //   file: "./lop-11/gkii/1101.html"
+      // },
+      // {
+      //   maDe: "1201",
+      //   tenDe: "Đề kiểm tra Cuối kì I — Toán 12",
+      //   moTa: "Ứng dụng đạo hàm khảo sát hàm số, vectơ trong không gian và thống kê.",
+      //   khoi: "12",
+      //   kyThi: "HKI",
+      //   loai: "KIEM_TRA",
+      //   lop: "12A5, 12A6",
+      //   thoiGian: "90 phút",
+      //   file: "./lop-12/hki/1201.html"
+      // },
+      // {
+      //   maDe: "TN2027_01",
+      //   tenDe: "Đề thi thử Tốt nghiệp THPT — Đề số 01",
+      //   moTa: "Cấu trúc 3 phần theo định dạng kỳ thi Tốt nghiệp THPT GDPT 2018.",
+      //   khoi: "12",
+      //   kyThi: "TN_THPT",
+      //   loai: "KIEM_TRA",
+      //   lop: "Khối 12",
+      //   thoiGian: "90 phút",
+      //   file: "./lop-12/thi-thu-tn-thpt/TN2027_01.html"
+      // }
+    ];
+
+    /* ======================== LOGIC HIỂN THỊ & LỌC ======================== */
+    let activeKhoi = "ALL";
+    let activeKy = "ALL";
+    let activeMode = "ALL";
+    let searchTerm = "";
+
+    const overviewGrid = document.getElementById("overview-grid");
+    const gradeSections = document.getElementById("grade-sections");
+    const resultMeta = document.getElementById("result-meta");
+    const resetBtn = document.getElementById("reset-btn");
+    const gradeButtons = document.querySelectorAll(".grade-btn");
+    const kyButtons = document.querySelectorAll("[data-ky]");
+    const modeButtons = document.querySelectorAll("[data-mode]");
+    const btnKyTn = document.getElementById("btn-ky-tn");
+    const searchInput = document.getElementById("search-input");
+
+    function boDauTiengViet(str) {
+      return String(str || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/đ/g, "d")
+        .replace(/Đ/g, "D")
+        .toLowerCase();
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function chuanHoaKy(val) {
+      const k = String(val || "").trim().toUpperCase();
+      if (k === "TNTHPT" || k === "THI_THU_TN_THPT" || k === "TN-THPT") return "TN_THPT";
+      return k;
+    }
+
+    function khopBoLocCoBan(de, q) {
+      if (activeMode !== "ALL" && String(de.loai || "").toUpperCase() !== activeMode) return false;
+      if (q) {
+        const infoKy = THONG_TIN_KY[chuanHoaKy(de.kyThi)] || { nhan: "", ten: "" };
+        const hay = boDauTiengViet([
+          de.maDe, de.tenDe, de.moTa, de.lop,
+          "lop " + de.khoi, "khoi " + de.khoi,
+          infoKy.nhan, infoKy.ten
+        ].join(" "));
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    }
+
+    function capNhatBoDemVaTongQuan() {
+      const counts = { ALL: DANH_SACH_DE.length, "10": 0, "11": 0, "12": 0 };
+      DANH_SACH_DE.forEach(function (de) {
+        const k = String(de.khoi || "");
+        if (counts[k] !== undefined) counts[k]++;
+      });
+
+      Object.keys(counts).forEach(function (k) {
+        const el = document.getElementById("count-" + k);
+        if (el) el.textContent = counts[k];
+      });
+
+      overviewGrid.innerHTML = CAU_HINH_KHOI.map(function (cfg) {
+        const listKy = cfg.kyThi.map(function (code) {
+          return code === "TN_THPT" ? "Thi thử TN THPT" : code;
+        }).join(" · ");
+        return (
+          '<button type="button" class="overview-card is-' + cfg.khoi + '" data-jump-khoi="' + cfg.khoi + '">' +
+            '<div class="overview-top">' +
+              '<strong>' + escapeHtml(cfg.ten) + '</strong>' +
+              '<span class="count-pill">' + counts[cfg.khoi] + ' đề</span>' +
+            '</div>' +
+            '<div class="overview-tags">' + escapeHtml(listKy) + '</div>' +
+          '</button>'
+        );
+      }).join("");
+
+      overviewGrid.querySelectorAll("[data-jump-khoi]").forEach(function (card) {
+        card.addEventListener("click", function () {
+          chonKhoi(card.dataset.jumpKhoi);
+          const toolbar = document.querySelector(".toolbar");
+          if (toolbar) toolbar.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+    }
+
+    function chonKhoi(khoi) {
+      activeKhoi = khoi;
+      gradeButtons.forEach(function (b) {
+        b.classList.toggle("active", b.dataset.khoi === khoi);
+      });
+
+      // Mục Thi thử TN THPT chỉ dành riêng cho Lớp 12
+      const anTn = (khoi === "10" || khoi === "11");
+      btnKyTn.hidden = anTn;
+      if (anTn && activeKy === "TN_THPT") {
+        activeKy = "ALL";
+        kyButtons.forEach(function (b) {
+          b.classList.toggle("active", b.dataset.ky === "ALL");
+        });
+      }
+      render();
+    }
+
+    function taoTheDeHtml(de) {
+      const kyCode = chuanHoaKy(de.kyThi);
+      const isTn = kyCode === "TN_THPT";
+      const isPractice = String(de.loai || "").toUpperCase() === "LUYEN_TAP";
+
+      const cardClasses = ["exam-card"];
+      if (isPractice) cardClasses.push("is-practice");
+      if (isTn) cardClasses.push("is-tn");
+
+      const modeBadge = isPractice
+        ? '<span class="badge badge-practice">Luyện tập · 3 nấc gợi ý</span>'
+        : '<span class="badge badge-exam">Kiểm tra · Độc lập</span>';
+
+      const tnBadge = isTn
+        ? '<span class="badge badge-tn">Thi thử TN THPT</span>'
+        : '';
+
+      const metaParts = [];
+      if (de.lop) {
+        metaParts.push(
+          '<span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">' +
+          '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>' +
+          escapeHtml(de.lop) + '</span>'
+        );
+      }
+      if (de.thoiGian) {
+        metaParts.push(
+          '<span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">' +
+          '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>' +
+          escapeHtml(de.thoiGian) + '</span>'
+        );
+      }
+
+      const fileHint = String(de.file || "").replace(/^\.\//, "");
+
+      return (
+        '<article class="' + cardClasses.join(" ") + '">' +
+          '<div class="badge-row">' +
+            '<span class="badge badge-code">Mã đề: ' + escapeHtml(de.maDe) + '</span>' +
+            tnBadge +
+            modeBadge +
+          '</div>' +
+          '<h4>' + escapeHtml(de.tenDe) + '</h4>' +
+          (de.moTa ? '<p class="exam-desc">' + escapeHtml(de.moTa) + '</p>' : '') +
+          (metaParts.length ? '<div class="exam-meta">' + metaParts.join("") + '</div>' : '') +
+          '<div class="exam-actions">' +
+            '<a class="btn-open" href="' + escapeHtml(de.file) + '">Làm bài ngay →</a>' +
+            '<span class="file-hint">' + escapeHtml(fileHint) + '</span>' +
+          '</div>' +
+        '</article>'
+      );
+    }
+
+    function render() {
+      const q = boDauTiengViet(searchTerm.trim());
+      const dangLocChiTiet = (q !== "" || activeMode !== "ALL" || activeKy !== "ALL");
+      resetBtn.hidden = !(dangLocChiTiet || activeKhoi !== "ALL");
+
+      const khoiHienThi = CAU_HINH_KHOI.filter(function (cfg) {
+        if (activeKhoi !== "ALL" && cfg.khoi !== activeKhoi) return false;
+        if (activeKy !== "ALL" && !cfg.kyThi.includes(activeKy)) return false;
+        return true;
+      });
+
+      let tongDeKhop = 0;
+      const htmlBlocks = [];
+
+      khoiHienThi.forEach(function (cfg) {
+        const kyHienThi = cfg.kyThi.filter(function (k) {
+          return activeKy === "ALL" || k === activeKy;
+        });
+
+        let demTrongKhoi = 0;
+        const catHtml = [];
+
+        kyHienThi.forEach(function (kyCode) {
+          const infoKy = THONG_TIN_KY[kyCode];
+          const dsDe = DANH_SACH_DE.filter(function (de) {
+            return (
+              String(de.khoi) === cfg.khoi &&
+              chuanHoaKy(de.kyThi) === kyCode &&
+              khopBoLocCoBan(de, q)
+            );
+          });
+
+          demTrongKhoi += dsDe.length;
+          tongDeKhop += dsDe.length;
+
+          // Khi đang gõ tìm kiếm hoặc lọc chế độ, chỉ hiện mục có đề khớp (nếu có)
+          if ((q !== "" || activeMode !== "ALL") && dsDe.length === 0) {
+            return;
+          }
+
+          const duongDanMau = "lop-" + cfg.khoi + "/" + infoKy.thuMuc + "/";
+          const bodyHtml = dsDe.length > 0
+            ? '<div class="exam-grid">' + dsDe.map(taoTheDeHtml).join("") + '</div>'
+            : '<div class="cat-empty">' +
+                '<span>Chưa có đề nào trong mục này — sẽ cập nhật sớm.</span>' +
+                '<span class="cat-empty-folder">' + escapeHtml(duongDanMau) + '</span>' +
+              '</div>';
+
+          catHtml.push(
+            '<section class="cat-section' + (kyCode === "TN_THPT" ? " is-tn" : "") + '">' +
+              '<div class="cat-head">' +
+                '<div class="cat-title">' +
+                  '<span class="cat-pill">' + escapeHtml(infoKy.nhan) + '</span>' +
+                  '<h3>' + escapeHtml(infoKy.ten) + '</h3>' +
+                '</div>' +
+                '<span class="cat-count">' + dsDe.length + ' đề</span>' +
+              '</div>' +
+              bodyHtml +
+            '</section>'
+          );
+        });
+
+        if (catHtml.length === 0) return;
+
+        htmlBlocks.push(
+          '<div class="grade-block" data-khoi="' + cfg.khoi + '">' +
+            '<div class="grade-header">' +
+              '<div class="grade-title-wrap">' +
+                '<div class="grade-badge-lg">' + cfg.khoi + '</div>' +
+                '<div>' +
+                  '<h2>' + escapeHtml(cfg.ten) + '</h2>' +
+                  '<p>' + escapeHtml(cfg.moTa) + '</p>' +
+                '</div>' +
+              '</div>' +
+              '<span class="grade-total">' + demTrongKhoi + ' đề</span>' +
+            '</div>' +
+            '<div class="cat-list">' + catHtml.join("") + '</div>' +
+          '</div>'
+        );
+      });
+
+      const nhanKhoi = activeKhoi === "ALL" ? "Lớp 10, 11, 12" : "Lớp " + activeKhoi;
+      const nhanKy = activeKy === "ALL" ? "tất cả các kỳ" : (THONG_TIN_KY[activeKy] ? THONG_TIN_KY[activeKy].ten : activeKy);
+      resultMeta.textContent = "Hiện có " + tongDeKhop + " đề phù hợp (" + nhanKhoi + " · " + nhanKy + ").";
+
+      if (htmlBlocks.length === 0) {
+        gradeSections.innerHTML =
+          '<div class="empty-search">' +
+            '<strong>Không tìm thấy đề phù hợp với bộ lọc hiện tại</strong>' +
+            '<p>Bấm “Xóa bộ lọc” hoặc chọn lại khối lớp, kỳ kiểm tra để xem toàn bộ cấu trúc kho đề.</p>' +
+          '</div>';
+      } else {
+        gradeSections.innerHTML = htmlBlocks.join("");
+      }
+    }
+
+    // Hỗ trợ mở thẳng đúng khối & kỳ kiểm tra qua URL (vd: ?khoi=12&ky=TN_THPT)
+    function docThamSoUrl() {
+      const params = new URLSearchParams(window.location.search);
+      const qKhoi = params.get("khoi");
+      const qKy = chuanHoaKy(params.get("ky"));
+      if (["10", "11", "12"].includes(qKhoi)) {
+        activeKhoi = qKhoi;
+      }
+      if (THONG_TIN_KY[qKy]) {
+        activeKy = qKy;
+        if (qKy === "TN_THPT" && (activeKhoi === "10" || activeKhoi === "11")) {
+          activeKhoi = "12";
+        }
+      }
+    }
+
+    // Gắn sự kiện
+    gradeButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        chonKhoi(btn.dataset.khoi);
+      });
+    });
+
+    kyButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeKy = btn.dataset.ky;
+        kyButtons.forEach(function (b) {
+          b.classList.toggle("active", b.dataset.ky === activeKy);
+        });
+        // Nếu bấm Thi thử TN THPT khi đang ở lớp 10/11 thì tự chuyển sang Lớp 12
+        if (activeKy === "TN_THPT" && (activeKhoi === "10" || activeKhoi === "11")) {
+          chonKhoi("12");
+          return;
+        }
+        render();
+      });
+    });
+
+    modeButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeMode = btn.dataset.mode;
+        modeButtons.forEach(function (b) {
+          b.classList.toggle("active", b.dataset.mode === activeMode);
+        });
+        render();
+      });
+    });
+
+    searchInput.addEventListener("input", function (e) {
+      searchTerm = e.target.value || "";
+      render();
+    });
+
+    resetBtn.addEventListener("click", function () {
+      activeKhoi = "ALL";
+      activeKy = "ALL";
+      activeMode = "ALL";
+      searchTerm = "";
+      searchInput.value = "";
+      btnKyTn.hidden = false;
+      gradeButtons.forEach(function (b) { b.classList.toggle("active", b.dataset.khoi === "ALL"); });
+      kyButtons.forEach(function (b) { b.classList.toggle("active", b.dataset.ky === "ALL"); });
+      modeButtons.forEach(function (b) { b.classList.toggle("active", b.dataset.mode === "ALL"); });
+      render();
+    });
+
+    // Khởi tạo
+    docThamSoUrl();
+    gradeButtons.forEach(function (b) { b.classList.toggle("active", b.dataset.khoi === activeKhoi); });
+    kyButtons.forEach(function (b) { b.classList.toggle("active", b.dataset.ky === activeKy); });
+    btnKyTn.hidden = (activeKhoi === "10" || activeKhoi === "11");
+    capNhatBoDemVaTongQuan();
+    render();
+  </script>
+</body>
+</html>
